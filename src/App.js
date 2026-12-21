@@ -1,7 +1,7 @@
 import "./App.css";
 import Confetti from "./Confetti";
 
-const shareMessage = "I just ran my first container using Docker";
+const shareMessage = "Subhan just ran my first container using Docker";
 const shareLink = "https://docker.com/";
 
 const App = () => {
